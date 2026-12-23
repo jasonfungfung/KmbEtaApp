@@ -26,7 +26,7 @@
 
 ## 下載與安裝（Xiaomi 手機）
 
-1. 前往本儲存庫的 **Releases** 頁面下載 `KmbEtaTracker-v1.0.0-debug.apk`。
+1. 直接下載 [KmbEtaTracker-v1.0.0-debug.apk](https://github.com/jasonfungfung/KmbEtaApp/raw/apk-releases/KmbEtaTracker-v1.0.0-debug.apk)（亦可在 **Releases** 頁面找到）。
 2. 在 Xiaomi 手機的「檔案管理」開啟 APK 並允許安裝未知來源應用即可安裝。
 3. 或透過 USB 使用 `adb install -r KmbEtaTracker-v1.0.0-debug.apk` 安裝。
 
